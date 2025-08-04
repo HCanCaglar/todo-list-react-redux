@@ -1,0 +1,11 @@
+export const ENTER_TODO = "ENTER_TODO";
+export const GET_TODO_SUCCESS = "GET_TODO_SUCCESS";
+export const ADD_TO_LIST = "ADD_TO_LIST";
+
+export const REMOVE_TODO = "REMOVE_TODO";
+
+export const SAVE_DETAIL = "SAVE_DETAIL";
+
+export const COMPLETED_TODOS = "COMPLETED_TODOS";
+
+export const MARK_REMINDER_NOTIFIED = "MARK_REMINDER_NOTIFIED";
